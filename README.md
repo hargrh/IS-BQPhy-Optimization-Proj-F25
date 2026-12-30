@@ -58,9 +58,3 @@ python CVaROptimization.py
 Heman Kolla and Harry Hargreaves. Rensselaer Polytechnic Institute, October to December 2025.
 
 Of the 35 commits on the main branch, Heman made 26 and Harry made 9.
-
----
-
-## Original team README
-
-# IS-BQPhy-Optimization-Proj-F25
